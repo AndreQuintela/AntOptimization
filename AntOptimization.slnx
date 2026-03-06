@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="antoptimization.client/antoptimization.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="AntOptimization.Domain/AntOptimization.Domain.csproj" />
+  <Project Path="AntOptimization.Infrastructure/AntOptimization.Infrastructure.csproj" />
+  <Project Path="AntOptimization.IoC/AntOptimization.IoC.csproj" />
+  <Project Path="AntOptimization.Server/AntOptimization.Server.csproj" />
+  <Project Path="AntOptimization.Services/AntOptimization.Services.csproj" />
+</Solution>
